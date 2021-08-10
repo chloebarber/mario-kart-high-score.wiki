@@ -13,6 +13,8 @@
 | country_code  | int  | not null              |
 | bio           | text  | not null              |
 
+* `userId` references `users` table
+
 
 ## Courses
 | column name   | data type | details               |
