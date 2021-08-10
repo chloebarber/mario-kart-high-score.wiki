@@ -11,24 +11,24 @@ ______, is a MapMyRun clone.
 * Users can edit records on courses
 
 # 3. Comments
-* Users can add/delete/edit comments on courses
+* Logged in users can add/delete/edit comments on courses
 
-## 4. Friends
+# 4. Friends
 * Users can friend/unfriend other users
 * Users can approve friend requests
 
-## 5. Landing Page
-* Users can view cups, courses, top records, and recently logged records
+# 5. Landing Page
+* All Users can view cups, courses, top records, and recently logged records
 
-## 6. User Dashboard
+# 6. User Dashboard
 * Users can view complete tracks and recent records
 * Users can view current friend list
 
-## 8. Navigation Bar
+# 8. Navigation Bar
 * Shows session user
 * Login/logout and create record button
 
-## 9. Footer
+# 9. Footer
 * List of Website Creators
 
 ## Bonus Feature
