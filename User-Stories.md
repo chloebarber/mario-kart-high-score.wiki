@@ -76,10 +76,10 @@ Summary: As an unregistered and unauthorized user, I want to be able to sign up 
 
 # * User Dashboard
 1. As a logged out user, I will not be able to see a User Dashboard option
-1. As a logged-in user, I would like to be able to click on my avatar in the upper right-hand corner (?) to be directed to my User Dashboard 
+1. As a logged-in user, I would like to be able to click on my avatar in the upper right-hand corner to be directed to my User Dashboard 
 1. When I’m on the `/user:id` page I can:
 * View my user information (e.g., username, email, bio, avatar, country flag)
-* Edit my bio, avatar, or country flag (?)
-* Edit or delete my race record(s) (?)
+* Edit my bio, avatar, or country flag 
+* Edit or delete my race record(s) 
 * View my courses raced
 * View, accept or reject, or delete my friends
