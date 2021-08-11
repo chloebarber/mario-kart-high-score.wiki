@@ -1,7 +1,6 @@
 # ![](https://emojis.slackmojis.com/emojis/images/1490885301/1973/mario_luigi_dance.gif?1490885301) Welcome to the group-project-2 wiki! ![](https://emojis.slackmojis.com/emojis/images/1490885301/1973/mario_luigi_dance.gif?1490885301)
 
 [name] is a full-stack web application inspired by [MapMyRun](https://www.mapmyrun.com/). 
-
 Track your Mario Kart runs and get your distance, log and share record times with friends, plan your next course to run, and more....
 
 ## [Feature List](https://github.com/chloebarber/group-project-2/wiki/Feature-List)
