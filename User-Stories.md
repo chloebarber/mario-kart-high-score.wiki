@@ -1,0 +1,85 @@
+# **🕹User Stories🕹**
+
+## Users
+
+# * Sign Up
+Summary: As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+
++. As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+* When I'm on the `/signup` page:
+1. I would like to be able to enter my email, username, avatar selection, country, bio, and password on a clearly laid out form.
+1. I would like the website to log me in upon successful completion of the sign-up form.
+1. So that I can seamlessly access the site's functionality
+1. If my login is unsuccessful, I would like to be informed of the validations I failed to pass
+
+# * Log in
++. As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+* When I am on the `/login` page:
+1. I would like to be able to enter my email/username and password on a form.
+1. I would like the website to log me in upon successful completion of the log-in form.
+1. So that I can seamlessly access the site's functionality
+
+* When I enter invalid data on the log-up form:
+1. I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+1. So that I can try again without needing to refill forms I entered valid data into.
+
+# * Demo User
+1. As an unregistered user and unauthorized user, I would like to find a button on the signup/login page to allow me to visit the site as a guest without signing up or logging in.
+1. When I click on the demo user button I will have access as a normal user to test the site’s features and functionality without credentials.
+
+# * Log Out
+1. As a logged in user, I want to log out via an easy to find log out button on the navigation bar. 
+1. While on any page of the site, I can log out of my account and be redirected to the homepage.
+
+
+# * Records
++. View Records
+1. As a logged in or logged out user, I want to be able to view records left by registered users on Course pages.
+1. As a logged in user, I want to be able to view records left by a user on their `/user:id` page (someone else’s profile page).
+
++. Create Records
+1. As a logged in user, I want to be able to post records on Course pages.
+
++. Update Records
+1. As a logged in user, I want to be able to edit records by clicking an Edit button associated with the record anywhere that record appears.
+
++. Delete Records
+1. As a logged in user, I want to be able to delete records by clicking an Delete button associated with the record anywhere that record appears.
+
+
+# * Comments
++. View Comments
+1. As a logged in or logged out user, I want to be able to view comments left by registered users on Course pages.
+
++. Create Comments
+1. As a logged in user, I want to be able to post comments on Course pages.
+
++. Update Comments
+1. As a logged in user, I want to be able to edit comments on Course pages by clicking an Edit button to make permanent changes to the comments I have posted.
+
++. Delete Comments
+1. As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment to permanently delete comments I have posted.
+
+
+# * Friends
+1. As a logged-out user, I will not be able to connect with or see a list of friends
+1. As a logged-in user, I would like to be able to:
+* Connect with friends and see a list of all of my friends in my User Dashboard
+* Delete friends
+1. When I’m on someone else’s profile page (`/user:id`), I want to be able to:
+* Click a button to send a friend request
+1. When I’m on my User Dashboard (`/user:id`), I want to be able to:
+* View friend requests sent to me
+* Accept or reject friend requests sent to me
+* Delete friends 
+
+
+# * User Dashboard
+1. As a logged out user, I will not be able to see a User Dashboard option
+1. As a logged-in user, I would like to be able to click on my avatar in the upper right-hand corner (?) to be directed to my User Dashboard 
+1. When I’m on the `/user:id` page I can:
+* View my user information (e.g., username, email, bio, avatar, country flag)
+* Edit my bio, avatar, or country flag (?)
+* Edit or delete my race record(s) (?)
+* View my courses raced
+* View, accept or reject, or delete my friends
