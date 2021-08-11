@@ -1,4 +1,4 @@
-# ![toad](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/toad.gif?raw=true) Welcome to the group-project-2 wiki! ![Smile_v2_Luigi](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Smilie_v2_Luigi.gif?raw=true)
+# ![](https://emojis.slackmojis.com/emojis/images/1490885301/1973/mario_luigi_dance.gif?1490885301) Welcome to the group-project-2 wiki! ![](https://emojis.slackmojis.com/emojis/images/1490885301/1973/mario_luigi_dance.gif?1490885301)
 
 [name] is a full-stack web application inspired by [MapMyRun](https://www.mapmyrun.com/). 
 
