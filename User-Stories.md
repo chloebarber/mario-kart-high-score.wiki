@@ -7,21 +7,21 @@ Summary: As an unregistered and unauthorized user, I want to be able to sign up 
 
 +. As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 * When I'm on the `/signup` page:
-1. I would like to be able to enter my email, username, avatar selection, country, bio, and password on a clearly laid out form.
-1. I would like the website to log me in upon successful completion of the sign-up form.
-1. So that I can seamlessly access the site's functionality
-1. If my login is unsuccessful, I would like to be informed of the validations I failed to pass
+> 1. I would like to be able to enter my email, username, avatar selection, country, bio, and password on a clearly laid out form.
+> 1. I would like the website to log me in upon successful completion of the sign-up form.
+> 1. So that I can seamlessly access the site's functionality
+> 1. If my login is unsuccessful, I would like to be informed of the validations I failed to pass
 
 # * Log in
 +. As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 * When I am on the `/login` page:
-1. I would like to be able to enter my email/username and password on a form.
-1. I would like the website to log me in upon successful completion of the log-in form.
-1. So that I can seamlessly access the site's functionality
+> 1. I would like to be able to enter my email/username and password on a form.
+> 1. I would like the website to log me in upon successful completion of the log-in form.
+> 1. So that I can seamlessly access the site's functionality
 
 * When I enter invalid data on the log-up form:
-1. I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-1. So that I can try again without needing to refill forms I entered valid data into.
+> 1. I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+> 1. So that I can try again without needing to refill forms I entered valid data into.
 
 # * Demo User
 1. As an unregistered user and unauthorized user, I would like to find a button on the signup/login page to allow me to visit the site as a guest without signing up or logging in.
