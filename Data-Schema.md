@@ -19,7 +19,7 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
-| user_id          | integer    |  not nullable         |
+| user_id          | integer    |  not nullable, foreign key         |
 | course_id   | integer    |  not nullable         |
 | time      | datetime[?]       |  not nullable         |
 | character           | string       |    not nullable                   |
