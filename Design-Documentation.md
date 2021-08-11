@@ -1,2 +1,2 @@
-# ![](https://emojis.slackmojis.com/emojis/images/1586970316/8633/mario_kart_spinning.gif?1586970316) Home Page ![](https://emojis.slackmojis.com/emojis/images/1586970316/8633/mario_kart_spinning.gif?1586970316)
+# ![](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/toad.gif?raw=true) Home Page ![](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/toad.gif?raw=true)
 ![](https://i.imgur.com/RZqBfNO.png)
