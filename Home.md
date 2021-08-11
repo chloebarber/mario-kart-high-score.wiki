@@ -1,4 +1,4 @@
-# ![Coin-pip](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Coin-Pip.gif?raw=true) Welcome to the group-project-2 wiki! ![Coin-pip](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Coin-Pip.gif?raw=true)
+# ![Coin-pip](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Coin-Pip.gif?raw=true) Welcome to the group-project-2 wiki! 
 
 [name] is a full-stack web application inspired by [MapMyRun](https://www.mapmyrun.com/). 
 
