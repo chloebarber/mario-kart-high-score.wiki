@@ -1,14 +1,15 @@
-______, is a MapMyRun clone. 
-
-# 1. User can create, login, logout
-* Users can use a demo login 
+# Create Account, Demo User, User Login, User Logout
+* Users can sign up, log in, and log out
+* Users can't use certain features without logging in
+* Logged in users are directed to the home page
+* Logged out users are directed to the home page
 * Users can update user info
 
 # 2. Records
 * Users can view records on courses
-* Users can log records on courses
-* Users can delete records on courses
-* Users can edit records on courses
+* Logged in users can log records on courses
+* Logged in users can delete their own records on courses
+* Logged in users can edit their own records on courses
 
 # 3. Comments
 * Logged in users can add/delete/edit comments on courses
