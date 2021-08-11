@@ -33,32 +33,32 @@ Summary: As an unregistered and unauthorized user, I want to be able to sign up 
 
 
 # * Records
-+. View Records
-1. As a logged in or logged out user, I want to be able to view records left by registered users on Course pages.
-1. As a logged in user, I want to be able to view records left by a user on their `/user:id` page (someone else’s profile page).
+1. View Records
+* As a logged in or logged out user, I want to be able to view records left by registered users on Course pages.
+* As a logged in user, I want to be able to view records left by a user on their `/user:id` page (someone else’s profile page).
 
-+. Create Records
-1. As a logged in user, I want to be able to post records on Course pages.
+1. Create Records
+* As a logged in user, I want to be able to post records on Course pages.
 
-+. Update Records
-1. As a logged in user, I want to be able to edit records by clicking an Edit button associated with the record anywhere that record appears.
+1. Update Records
+* As a logged in user, I want to be able to edit records by clicking an Edit button associated with the record anywhere that record appears.
 
-+. Delete Records
-1. As a logged in user, I want to be able to delete records by clicking an Delete button associated with the record anywhere that record appears.
+1. Delete Records
+* As a logged in user, I want to be able to delete records by clicking an Delete button associated with the record anywhere that record appears.
 
 
 # * Comments
-+. View Comments
-1. As a logged in or logged out user, I want to be able to view comments left by registered users on Course pages.
+1. View Comments
+* As a logged in or logged out user, I want to be able to view comments left by registered users on Course pages.
 
-+. Create Comments
-1. As a logged in user, I want to be able to post comments on Course pages.
+1. Create Comments
+* As a logged in user, I want to be able to post comments on Course pages.
 
-+. Update Comments
-1. As a logged in user, I want to be able to edit comments on Course pages by clicking an Edit button to make permanent changes to the comments I have posted.
+1. Update Comments
+* As a logged in user, I want to be able to edit comments on Course pages by clicking an Edit button to make permanent changes to the comments I have posted.
 
-+. Delete Comments
-1. As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment to permanently delete comments I have posted.
+1. Delete Comments
+* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment to permanently delete comments I have posted.
 
 
 # * Friends
