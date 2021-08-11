@@ -10,7 +10,7 @@
 | password      | varchar   |  not nullable         |
 | character_pfp | enum      |  not nullable         |
 | bio           | text      |  not nullable         |
-| country_code  | int       |                       |
+| country_code  | integer       |                       |
 
 
 
@@ -19,8 +19,8 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
-| user_id          | int    |  not nullable         |
-| course_id   | int    |  not nullable         |
+| user_id          | integer    |  not nullable         |
+| course_id   | integer    |  not nullable         |
 | time      | datetime[?]       |  not nullable         |
 | character           | string       |    not nullable                   |
 
@@ -36,6 +36,6 @@
 | description   | string    |  not nullable         |
 | splash_img    | string    |  not nullable         |
 | map_img       | string    |  not nullable         |
-| distance      | int       |  not nullable         |
-| cup           | int       |  not nullable         |
-| cup_order     | int       |  not nullable         |
+| distance      | integer       |  not nullable         |
+| cup           | integer       |  not nullable         |
+| cup_order     | integer       |  not nullable         |
