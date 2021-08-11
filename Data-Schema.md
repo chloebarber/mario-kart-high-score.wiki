@@ -25,6 +25,7 @@
 | character           | string       |    not nullable                   |
 
 * `user_id` references `Users` table
+* `course_id` references `Courses` table
 
 
 ## Courses
@@ -39,3 +40,33 @@
 | distance      | integer       |  not nullable         |
 | cup           | integer       |  not nullable         |
 | cup_order     | integer       |  not nullable         |
+
+
+## Cups
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | serial    |  primary key          |
+| cup_name          | string    |  not nullable         |
+* `cup_name` references `Courses` table
+
+
+
+## Comments
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | serial    |  primary key          |
+| user_id          | integer    |  not nullable         |
+| course_id   | integer    |  not nullable         |
+| content      | string       |  not nullable         |
+* `user_id` references `Users` table
+* `course_id` references `Courses` table
+
+## Friends
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | serial    |  primary key          |
+| user_id          | integer    |  not nullable         |
+| friend_id   | integer    |  not nullable         |
+| pending_request      | boolean       |           |
+* `user_id` references `Users` table
+* `course_id` references `Courses` table
