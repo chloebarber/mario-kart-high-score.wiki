@@ -4,10 +4,10 @@
 
 Track your Mario Kart runs and get your distance, log and share record times with friends, plan your next course to run, and more....
 
-## [Feature List](https://github.com/chloebarber/group-project-2/wiki/MVP-Feature-List)
+## [Feature List](https://github.com/chloebarber/group-project-2/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP
 
-## [Data Schema](https://github.com/chloebarber/group-project-2/wiki/Database-Schema)
+## [Data Schema](https://github.com/chloebarber/group-project-2/wiki/Data-Schema)
 Schema of the PostgresQL database
 
 ## [Design Documentation](https://github.com/chloebarber/group-project-2/wiki/Design-Documentation)
