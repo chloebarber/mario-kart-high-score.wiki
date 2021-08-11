@@ -34,8 +34,8 @@ Summary: As an unregistered and unauthorized user, I want to be able to sign up 
 
 # * Records
 1. View Records
-* As a logged in or logged out user, I want to be able to view records left by registered users on Course pages.
-* As a logged in user, I want to be able to view records left by a user on their `/user:id` page (someone else’s profile page).
+> * As a logged in or logged out user, I want to be able to view records left by registered users on Course pages.
+> * As a logged in user, I want to be able to view records left by a user on their `/user:id` page (someone else’s profile page).
 
 1. Create Records
 * As a logged in user, I want to be able to post records on Course pages.
@@ -51,35 +51,35 @@ Summary: As an unregistered and unauthorized user, I want to be able to sign up 
 1. View Comments
 * As a logged in or logged out user, I want to be able to view comments left by registered users on Course pages.
 
-1. Create Comments
+2. Create Comments
 * As a logged in user, I want to be able to post comments on Course pages.
 
-1. Update Comments
+3. Update Comments
 * As a logged in user, I want to be able to edit comments on Course pages by clicking an Edit button to make permanent changes to the comments I have posted.
 
-1. Delete Comments
+4. Delete Comments
 * As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment to permanently delete comments I have posted.
 
 
 # * Friends
 1. As a logged-out user, I will not be able to connect with or see a list of friends
 1. As a logged-in user, I would like to be able to:
-* Connect with friends and see a list of all of my friends in my User Dashboard
-* Delete friends
-1. When I’m on someone else’s profile page (`/user:id`), I want to be able to:
-* Click a button to send a friend request
-1. When I’m on my User Dashboard (`/user:id`), I want to be able to:
-* View friend requests sent to me
-* Accept or reject friend requests sent to me
-* Delete friends 
+> * Connect with friends and see a list of all of my friends in my User Dashboard
+> * Delete friends
+3. When I’m on someone else’s profile page (`/user:id`), I want to be able to:
+> * Click a button to send a friend request
+4. When I’m on my User Dashboard (`/user:id`), I want to be able to:
+> * View friend requests sent to me
+> * Accept or reject friend requests sent to me
+> * Delete friends 
 
 
 # * User Dashboard
 1. As a logged out user, I will not be able to see a User Dashboard option
 1. As a logged-in user, I would like to be able to click on my avatar in the upper right-hand corner to be directed to my User Dashboard 
 1. When I’m on the `/user:id` page I can:
-* View my user information (e.g., username, email, bio, avatar, country flag)
-* Edit my bio, avatar, or country flag 
-* Edit or delete my race record(s) 
-* View my courses raced
-* View, accept or reject, or delete my friends
+> * View my user information (e.g., username, email, bio, avatar, country flag)
+> * Edit my bio, avatar, or country flag 
+> * Edit or delete my race record(s) 
+> * View my courses raced
+> * View, accept or reject, or delete my friends
