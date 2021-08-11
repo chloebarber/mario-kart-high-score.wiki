@@ -37,14 +37,14 @@ Summary: As an unregistered and unauthorized user, I want to be able to sign up 
 > * As a logged in or logged out user, I want to be able to view records left by registered users on Course pages.
 > * As a logged in user, I want to be able to view records left by a user on their `/user:id` page (someone else’s profile page).
 
-1. Create Records
-* As a logged in user, I want to be able to post records on Course pages.
+2. Create Records
+> * As a logged in user, I want to be able to post records on Course pages.
 
-1. Update Records
-* As a logged in user, I want to be able to edit records by clicking an Edit button associated with the record anywhere that record appears.
+3. Update Records
+> * As a logged in user, I want to be able to edit records by clicking an Edit button associated with the record anywhere that record appears.
 
-1. Delete Records
-* As a logged in user, I want to be able to delete records by clicking an Delete button associated with the record anywhere that record appears.
+4. Delete Records
+> * As a logged in user, I want to be able to delete records by clicking an Delete button associated with the record anywhere that record appears.
 
 
 # * Comments
