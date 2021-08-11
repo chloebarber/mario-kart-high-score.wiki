@@ -69,4 +69,4 @@
 | friend_id   | integer    |  not nullable         |
 | pending_request      | boolean       |           |
 * `user_id` references `Users` table
-* `course_id` references `Courses` table
+* `friend_id` references `Users` table
