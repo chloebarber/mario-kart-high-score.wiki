@@ -49,16 +49,16 @@ Summary: As an unregistered and unauthorized user, I want to be able to sign up 
 
 # * Comments
 1. View Comments
-* As a logged in or logged out user, I want to be able to view comments left by registered users on Course pages.
+> * As a logged in or logged out user, I want to be able to view comments left by registered users on Course pages.
 
 2. Create Comments
-* As a logged in user, I want to be able to post comments on Course pages.
+> * As a logged in user, I want to be able to post comments on Course pages.
 
 3. Update Comments
-* As a logged in user, I want to be able to edit comments on Course pages by clicking an Edit button to make permanent changes to the comments I have posted.
+> * As a logged in user, I want to be able to edit comments on Course pages by clicking an Edit button to make permanent changes to the comments I have > posted.
 
 4. Delete Comments
-* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment to permanently delete comments I have posted.
+> * As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment to permanently delete comments I have posted.
 
 
 # * Friends
