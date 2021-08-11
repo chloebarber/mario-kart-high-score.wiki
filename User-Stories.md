@@ -1,4 +1,4 @@
-# **🕹User Stories🕹**
+# **![nes](https://github.com/snipe/awesome-emoji/blob/master/gaming/misc/nes2.png?raw=true) Stories ![nes](https://github.com/snipe/awesome-emoji/blob/master/gaming/misc/nes2.png?raw=true)**
 
 ## Users
 
