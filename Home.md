@@ -13,5 +13,5 @@ Schema of the PostgresQL database
 ## [Design Documentation](https://github.com/chloebarber/group-project-2/wiki/Design-Documentation)
 Wireframes and mock ups
 
-##[User Stories](https://github.com/chloebarber/group-project-2/wiki/User-Stories)
+## [User Stories](https://github.com/chloebarber/group-project-2/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
