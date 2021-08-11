@@ -1,7 +1,5 @@
 # **![nes](https://github.com/snipe/awesome-emoji/blob/master/gaming/misc/nes2.png?raw=true) Stories ![nes](https://github.com/snipe/awesome-emoji/blob/master/gaming/misc/nes2.png?raw=true)**
 
-## Users
-
 # ![plant](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/plant.gif?raw=true) Sign Up 
 Summary: As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 
