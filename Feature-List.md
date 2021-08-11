@@ -1,4 +1,4 @@
-# Create Account, Demo User, User Login, User Logout
+# 1. Create Account, Demo User, User Login, User Logout
 * Users can sign up, log in, and log out
 * Users can't use certain features without logging in
 * Logged in users are directed to the home page
