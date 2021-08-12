@@ -17,7 +17,7 @@ Summary: As an unregistered and unauthorized user, I want to be able to sign up 
 > * I would like the website to log me in upon successful completion of the log-in form.
 > * So that I can seamlessly access the site's functionality
 
-1. When I enter invalid data on the log-up form:
+2. When I enter invalid data on the log-up form:
 > * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 > * So that I can try again without needing to refill forms I entered valid data into.
 
