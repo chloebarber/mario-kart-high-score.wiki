@@ -7,9 +7,9 @@ get all courses for that game organized into cups
 ## `GET game/course/:id`
 get course info, records, and comments for that course
 
-## `POST game/course/:id/newcomment`
-###  `PUT game/course/:id/newcomment`
-###  `DELETE game/course/:id/newcomment`
+* ## `POST game/course/:id/newcomment`
+* ##  `PUT game/course/:id/newcomment`
+* ## `DELETE game/course/:id/newcomment`
 post new comment, edit or delete comment on course
 
 ## `POST game/course/:id/newrecord`
