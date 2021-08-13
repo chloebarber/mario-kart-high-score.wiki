@@ -26,7 +26,7 @@
 
 * `user_id` references `Users` table
 * `course_id` references `Courses` table
-
+* `Users` can have many `Records`
 
 ## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Courses 
 
@@ -40,6 +40,7 @@
 | distance      | integer       |  not nullable         |
 | cup           | integer       |  not nullable         |
 | cup_order     | integer       |  not nullable         |
+* `Courses` have many `Records`
 
 
 ## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Cups 
@@ -48,7 +49,6 @@
 | id            | serial    |  primary key          |
 | cup_name          | string    |  not nullable         |
 * `cup_name` references `Courses` table
-
 
 
 ## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Comments 
@@ -60,6 +60,7 @@
 | content      | string       |  not nullable         |
 * `user_id` references `Users` table
 * `course_id` references `Courses` table
+* `Courses` can have many `Comments`
 
 ## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Friends 
 | column name   | data type | details               |
