@@ -10,10 +10,10 @@ Track your Mario Kart runs and get your distance, log and share record times wit
 ![Goomba](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Goomba.gif?raw=true) Schema of the PostgresQL database
 
 ## [Backend Routes](https://github.com/chloebarber/group-project-2/wiki/Backend-Routes) 
-![Goomba](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Goomba.gif?raw=true) 
+![Goomba](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Goomba.gif?raw=true)  API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
 ## [Frontend Routes](https://github.com/chloebarber/group-project-2/wiki/Frontend-Routes) 
-![Goomba](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Goomba.gif?raw=true) 
+![Goomba](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Goomba.gif?raw=true) Routes that return an HTML page that the user can interact with
 
 ## [Design Documentation](https://github.com/chloebarber/group-project-2/wiki/Design-Documentation)
 ![Goomba](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Goomba.gif?raw=true) Wireframes and mock ups
