@@ -1,4 +1,4 @@
-# ![donkey-kong](https://github.com/snipe/awesome-emoji/blob/master/gaming/misc/donkey-kong.gif?raw=true)FEATURE LIST![donkey-kong](https://github.com/snipe/awesome-emoji/blob/master/gaming/misc/donkey-kong.gif?raw=true)
+# ![](https://emojis.slackmojis.com/emojis/images/1537279527/4687/mario_kart_toad.gif?1537279527)FEATURE LIST![](https://emojis.slackmojis.com/emojis/images/1537279527/4687/mario_kart_toad.gif?1537279527)
 
 # 1. ![Coin-pip](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Coin-Pip.gif?raw=true) Create Account, Demo User, User Login, User Logout ![Coin-pip](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Coin-Pip.gif?raw=true)
 * Users can sign up, log in, and log out
