@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Llh4xuY.png)
+![](https://i.imgur.com/bikR5Vr.png)
 
 ## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true)Users 
 
