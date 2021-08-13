@@ -9,6 +9,10 @@ Track your Mario Kart runs and get your distance, log and share record times wit
 ## [Data Schema](https://github.com/chloebarber/group-project-2/wiki/Data-Schema)
 ![Goomba](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Goomba.gif?raw=true) Schema of the PostgresQL database
 
+## [API Documentation](https://github.com/chloebarber/group-project-2/wiki/API-Documentation) 
+
+## [Frontend Routes](https://github.com/chloebarber/group-project-2/wiki/Frontend-Routes) 
+
 ## [Design Documentation](https://github.com/chloebarber/group-project-2/wiki/Design-Documentation)
 ![Goomba](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Goomba.gif?raw=true) Wireframes and mock ups
 
