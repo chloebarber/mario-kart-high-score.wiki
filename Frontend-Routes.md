@@ -25,6 +25,6 @@ Displays all cups for a game with course breakdowns for each, all are links to /
 
 Shows the course map, records for that course, comments on that course, etc
 
-## /user/:id
+## `/user/:id`
 user view - records for that user, pfp, etc
 
