@@ -2,41 +2,29 @@
 
 ## `/login`
 
-### Log in page
 
 This page displays a log in form
 
-* `GET /login`
-* `POST /login`
 
 ## `/signup`
 
 This page displays a signup form.
 
-### Sign up page
-
-* `GET /signup`
-* `POST /signup`
 
 ## `/`
 
-This page displays Courses and ten most recent Records, as well as a navigation bar with login/signup or logout buttons.  Each Record has an update and delete button _if it belongs to the currently logged in user_.  Logged in users can Comment on the Courses on this page.
+This page displays each MK game in the DB and ten most recent Records, as well as a navigation bar with login/signup or logout buttons. The games are clickble to redirect to /game/:id
 
-* `GET /`
-* `POST /courses/:id/records`
-* `DELETE /courses/:id/records`
 
-## `/records`
+## `/game/:id`
 
-This page displays a form with which a logged in user can craft a new Record, as well as a navigation bar with login/signup or logout buttons.
+Displays all cups for a game with course breakdowns for each, all are links to /game/:id1/course/:id2
 
-* `POST /records`
 
-## `/records/:id`
+## `/game/course/:id`
 
-This page displays individual Records with associated Courses, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the Record, this page also displays an update and delete button.  
+Shows the course map, records for that course, comments on that course, etc
 
-* `GET /records/:id`
-* `POST /courses/:id/records`
-* `DELETE /courses/:id/records`
+## /user/:id
+user view - records for that user, pfp, etc
 
