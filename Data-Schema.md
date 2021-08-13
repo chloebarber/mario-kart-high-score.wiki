@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/bikR5Vr.png)
 
-## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true)Users 
+## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Users 
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -14,7 +14,7 @@
 
 
 
-## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true)Records 
+## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Records 
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -28,7 +28,7 @@
 * `course_id` references `Courses` table
 
 
-## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true)Courses 
+## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Courses 
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -42,7 +42,7 @@
 | cup_order     | integer       |  not nullable         |
 
 
-## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true)Cups 
+## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Cups 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
@@ -51,7 +51,7 @@
 
 
 
-## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true)Comments 
+## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Comments 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
@@ -61,7 +61,7 @@
 * `user_id` references `Users` table
 * `course_id` references `Courses` table
 
-## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true)Friends 
+## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Friends 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
