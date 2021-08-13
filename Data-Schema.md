@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/bikR5Vr.png)
 
-## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Users 
+## ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464) Users ![](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464)
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -14,7 +14,7 @@
 
 
 
-## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Records 
+## ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464) Records ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464)
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -28,7 +28,7 @@
 * `course_id` references `Courses` table
 * `Users` can have many `Records`
 
-## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Courses 
+## ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464) Courses ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464)
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -43,7 +43,7 @@
 * `Courses` have many `Records`
 
 
-## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Cups 
+## ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464) Cups ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464)
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
@@ -51,7 +51,7 @@
 * `cup_name` references `Courses` table
 
 
-## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Comments 
+## ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464) Comments ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464)
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
@@ -62,7 +62,7 @@
 * `course_id` references `Courses` table
 * `Courses` can have many `Comments`
 
-## ![supermariowalkright](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/supermariowalkright.gif?raw=true) Friends 
+## ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464) Friends ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464)
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
