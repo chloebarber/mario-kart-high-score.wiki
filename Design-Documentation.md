@@ -1,2 +1,2 @@
-# ![](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/toad.gif?raw=true) Home Page ![](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/toad.gif?raw=true)
+# ![](https://emojis.slackmojis.com/emojis/images/1619149615/32570/mario-mushroom_rainbow.gif?1619149615) Home Page ![](https://emojis.slackmojis.com/emojis/images/1619149615/32570/mario-mushroom_rainbow.gif?1619149615)
 ![](https://i.imgur.com/RZqBfNO.png)
