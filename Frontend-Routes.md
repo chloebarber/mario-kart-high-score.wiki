@@ -1,4 +1,4 @@
-# ![](https://github.com/anythingcodes/slack-emoji-for-techies/blob/gh-pages/emoji/mario.png?raw=true) User-facing routes ![](https://github.com/anythingcodes/slack-emoji-for-techies/blob/gh-pages/emoji/mario.png?raw=true)
+# ![](https://emojis.slackmojis.com/emojis/images/1623091628/43682/koopa_shell.gif?1623091628) User-facing routes ![](https://emojis.slackmojis.com/emojis/images/1623091628/43682/koopa_shell.gif?1623091628)
 
 ## 🍄 `/login`
 
