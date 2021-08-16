@@ -38,7 +38,7 @@
 | splash_img    | string    |  not nullable         |
 | map_img       | string    |  not nullable         |
 | game_id       | integer   |  not nullable         |
-| cup           | string    |  not nullable         |
+| cup           | integer   |  not nullable         |
 | cup_order     | integer   |  not nullable         |
 * `game` references the `Games` table
 * `Courses` have many `Records`
