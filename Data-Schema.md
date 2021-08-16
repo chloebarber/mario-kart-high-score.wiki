@@ -10,7 +10,7 @@
 | password      | varchar   |  not nullable         |
 | character_pfp | enum      |  not nullable         |
 | bio           | text      |  not nullable         |
-| country_code  | integer       |                       |
+| country_code  | integer   |                       |
 
 
 
@@ -19,10 +19,10 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
-| user_id          | integer    |  not nullable, foreign key         |
-| course_id   | integer    |  not nullable         |
-| time      | integer       |  not nullable         |
-| character           | string       |    not nullable                   |
+| user_id       | integer   |  not nullable, foreign key         |
+| course_id     | integer   |  not nullable         |
+| time          | integer   |  not nullable         |
+| character     | string    |  not nullable         |
 
 * `user_id` references `Users` table
 * `course_id` references `Courses` table
@@ -37,18 +37,21 @@
 | description   | string    |  not nullable         |
 | splash_img    | string    |  not nullable         |
 | map_img       | string    |  not nullable         |
-| distance      | integer       |  not nullable         |
-| cup           | integer       |  not nullable         |
-| cup_order     | integer       |  not nullable         |
+| game_id       | integer   |  not nullable         |
+| cup           | string    |  not nullable         |
+| cup_order     | integer   |  not nullable         |
+* `game` references the `Games` table
 * `Courses` have many `Records`
 
 
-## ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464) Cups ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464)
+## ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464) Games ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464)
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
-| cup_name          | string    |  not nullable         |
-* `cup_name` references `Courses` table
+| game_name     | string    |  not nullable         |
+| description   | string    |  not nullable         |
+| splash_img    | string    |  not nullable         |
+
 
 
 ## ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464) Comments ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464)
