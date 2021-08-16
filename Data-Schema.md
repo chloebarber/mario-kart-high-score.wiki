@@ -20,7 +20,7 @@
 |---------------|-----------|-----------------------|
 | id            | serial    |  primary key          |
 | user_id       | integer   |  not nullable, foreign key         |
-| course_id     | integer   |  not nullable         |
+| course_id     | integer   |  not nullable, foreign key         |
 | time          | integer   |  not nullable         |
 | character     | string    |  not nullable         |
 
