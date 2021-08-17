@@ -22,7 +22,7 @@
 | user_id       | integer   |  not nullable, foreign key         |
 | course_id     | integer   |  not nullable, foreign key         |
 | time          | integer   |  not nullable         |
-| character     | string    |  not nullable         |
+| character     | enum    |  not nullable         |
 
 * `user_id` references `Users` table
 * `course_id` references `Courses` table
