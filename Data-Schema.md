@@ -50,7 +50,7 @@
 | id            | serial    |  primary key          |
 | game_name     | string    |  not nullable         |
 | description   | string    |  not nullable         |
-| splash_img    | string    |  not nullable         |
+| splash_image    | string    |  not nullable         |
 
 
 
