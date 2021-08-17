@@ -35,7 +35,7 @@
 | id            | serial    |  primary key          |
 | name          | string    |  not nullable         |
 | description   | string    |  not nullable         |
-| splash_image    | string    |  not nullable         |
+| splash_img    | string    |  not nullable         |
 | map_img       | string    |  not nullable         |
 | game_id       | integer   |  not nullable         |
 | cup           | integer   |  not nullable         |
