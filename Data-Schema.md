@@ -1,4 +1,4 @@
-![](https://i.imgur.com/bikR5Vr.png)
+![](https://i.imgur.com/tGKaDoX.png)
 
 ## ![supermariowalkright](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464) Users ![](https://emojis.slackmojis.com/emojis/images/1618527464/30424/donkey-kong-jr.gif?1618527464)
 
