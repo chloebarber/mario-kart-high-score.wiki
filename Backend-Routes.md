@@ -4,17 +4,17 @@
 ## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`GET game/:id` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
 * get all courses for that game organized into cups
 
-## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`GET game/course/:id` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
+## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`GET /course/:id` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
 * get course info, records, and comments for that course
 
-## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`POST game/course/:id/newcomment` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
-## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`PUT game/course/:id/newcomment` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
-## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`DELETE game/course/:id/newcomment` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
+## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`POST /comment` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
+## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`PUT /comment/:id` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
+## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`DELETE /comment:id` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
 * post new comment, edit or delete comment on course
 
-## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`POST game/course/:id/newrecord` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
-## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`PUT game/course/:id/newrecord` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
-## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`DELETE game/course/:id/newrecord` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
+## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`POST /record` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
+## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`PUT /record/:id` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
+## ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)`DELETE /record/:id` ![Yoshi](https://emojis.slackmojis.com/emojis/images/1494971113/2264/bowsermariokart.gif?1494971113)
 * post new record, edit or delete record on course
 
 
