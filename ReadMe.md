@@ -1,7 +1,7 @@
 # Mario Kart High Score
 Mario Kart High Score is an app based on the the Map My Run website that allows users to record their race times for their favorite Mario Kart courses and add comments about their race experience. Mario Kart High Score was created using Flask, React, and Redux.
 
-(add heroku link here)
+https://mk-highscores.herokuapp.com/
 
 All users may:
 * View six popular Mario Kart games on the home page
