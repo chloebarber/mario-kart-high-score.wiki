@@ -22,8 +22,10 @@ Logged-in users may:
 
 # App Structure 
 ## Backend
+Mario Kart High Score was built using Flask, Python, and a PostgreSQL database. Backend api routes follow ReSTful conventions.
 
 ## Frontend
+The frontend of Mario Kart High Score was built using Reach and Redux to allow for efficient and timely re-rendering.
 
 # Features
 ## Navigation
