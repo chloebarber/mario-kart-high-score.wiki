@@ -57,8 +57,3 @@ The `All Users` link in the navigation bar allows users to view all registered u
 
 ## Footer
 The footer remains at the bottom of the page even as users navigate from page to page. The footer includes links to the developers' LinkedIn and GitHub profiles pages, a link to the project's GitHub repository, and an acknowledgement of the Super MarioKart Wiki.
-
-# Libraries
-## Backend
-
-## Frontend
