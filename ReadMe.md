@@ -35,12 +35,19 @@ The navigation bar remains at the top of the page even as users visit different 
 Users are able to register for an account, or they can log into an existing account. Certain features can only be accessed by users who are registered and logged in. Mario Kart High Score uses werkzeug.security to ensure that passwords are hashed before being stored in the database. 
 
 ## Home Page
+The home page displays six popular Mario Kart games, and each individual game on the home page links to a list of 16 courses available in that game.
 
 ## Find Courses by Game
+Each individual game page displays 16 courses included with that game, organized by race cup (e.g., Mushroom, Flower, Star, Special). Each course in an individual game links to a course page, which displays details about that specific course and the comments and records connected to that course.
+
+## Course Pages
+Each course page displays a promo image for the course, an image of the course track, and a description of the course. The course page also displays comments and records added by registered users, and logged-in users can add/update/delete comments and add/delete records on the individual course page.
 
 ## Comments
+Logged-in users are authorized to create, update, and delete comments on courses. The comment form can be found on the individual course page.
 
 ## Records
+Logged-in users are authorized to create and delete records on courses. The record form can be found on the individual course page.
 
 ## User Profile
  
