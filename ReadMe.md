@@ -29,7 +29,7 @@ The frontend of Mario Kart High Score was built using Reach and Redux to allow f
 
 # Features
 ## Navigation
-The navigation bar remains at the top of the page even as users visit different areas of the website for easy access to the user's profile, opportunity creation, and logout options. The navigation bar also includes a link that will take the user directly to the home page.
+The navigation bar remains at the top of the page even as users visit different areas of the website for easy access to the user's profile, `All Users` link, and logout options. The navigation bar also includes a link that will take the user directly to the home page.
 
 ## User Login and Signup
 Users are able to register for an account, or they can log into an existing account. Certain features can only be accessed by users who are registered and logged in. Mario Kart High Score uses werkzeug.security to ensure that passwords are hashed before being stored in the database. 
@@ -50,8 +50,13 @@ Logged-in users are authorized to create, update, and delete comments on courses
 Logged-in users are authorized to create and delete records on courses. The record form can be found on the individual course page.
 
 ## User Profile
- 
+Logged-in users may view their username, character profile image, comments they have written and records they have posted on their profile page.
+
 ## User List
+The `All Users` link in the navigation bar allows users to view all registered users.
+
+## Footer
+The footer remains at the bottom of the page even as users navigate from page to page. The footer includes links to the developers' LinkedIn and GitHub profiles pages, a link to the project's GitHub repository, and an acknowledgement of the Super MarioKart Wiki.
 
 # Libraries
 ## Backend
