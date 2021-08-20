@@ -3,7 +3,7 @@
 [name] is a full-stack web application inspired by [MapMyRun](https://www.mapmyrun.com/). 
 Track your Mario Kart runs and get your distance, log and share record times with friends, plan your next course to run, and more....
 
-## ![Goomba](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Goomba.gif?raw=true) [Feature List](https://github.com/chloebarber/mario-kart-high-score/wiki/ReadMe)
+## ![Goomba](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Goomba.gif?raw=true) [ReadMe](https://github.com/chloebarber/mario-kart-high-score/wiki/ReadMe)
 * Overview of Mario Kart High Score
 
 ## ![Goomba](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Goomba.gif?raw=true) [Feature List](https://github.com/chloebarber/group-project-2/wiki/Feature-List)
