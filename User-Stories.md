@@ -1,7 +1,6 @@
 # **![nes](https://github.com/snipe/awesome-emoji/blob/master/gaming/misc/nes2.png?raw=true) Stories ![nes](https://github.com/snipe/awesome-emoji/blob/master/gaming/misc/nes2.png?raw=true)**
 
 # ![plant](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/plant.gif?raw=true) Sign Up ![plant](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/plant.gif?raw=true)
-Summary: As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 
 +. As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 1. When I'm on the `/signup` page:
