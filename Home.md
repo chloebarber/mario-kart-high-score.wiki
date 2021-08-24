@@ -1,6 +1,6 @@
-# ![](https://emojis.slackmojis.com/emojis/images/1490885301/1973/mario_luigi_dance.gif?1490885301) Welcome to the group-project-2 wiki! ![](https://emojis.slackmojis.com/emojis/images/1490885301/1973/mario_luigi_dance.gif?1490885301)
+# ![](https://emojis.slackmojis.com/emojis/images/1490885301/1973/mario_luigi_dance.gif?1490885301) Welcome to Mario Kart High Score wiki! ![](https://emojis.slackmojis.com/emojis/images/1490885301/1973/mario_luigi_dance.gif?1490885301)
 
-[name] is a full-stack web application inspired by [MapMyRun](https://www.mapmyrun.com/). 
+Mario Kart High Score is a full-stack web application inspired by [MapMyRun](https://www.mapmyrun.com/). 
 Track your Mario Kart runs and get your distance, log and share record times with friends, plan your next course to run, and more....
 
 ## ![Goomba](https://github.com/snipe/awesome-emoji/blob/master/gaming/mario/Goomba.gif?raw=true) [ReadMe](https://github.com/chloebarber/mario-kart-high-score/wiki/ReadMe)
